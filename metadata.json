@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Smart Davomat - Student Attendance",
+  "description": "A Gemini-powered attendance system that registers students via webcam and identifies them in real-time using multimodal AI analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
